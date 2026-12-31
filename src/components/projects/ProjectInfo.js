@@ -44,9 +44,10 @@ const projects = [
   {
     id: 5,
     title: "Fluency Through Fables - Spanish Learning Platform",
-    status: "In Development",
     description:
-      "A Spanish learning site built around graded short stories that progress from beginner to conversational, plus verb conjugation pages, CEFR-leveled vocabulary lessons from A1 to C2 with quizzes, and printable writing-practice sheets. Readers share answers to practice questions and correct each other in a community built to be safe for all ages, with content filters, flagging, and an admin moderation queue. Also includes an admin dashboard, reader-reported fixes for AI-generated content, an A/B-tested Stripe support link, and Chispa, a puppy mascot whose AI-drafted replies are reviewed before they're posted. It runs on Node.js with built-in SQLite and no third-party runtime packages, and has structured data and llms.txt for search and AI answer engines.",
+      "A live language-learning site, Spanish so far, with 225 graded short stories that progress from toddler-level sentences to conversation, 185 CEFR-leveled vocabulary lessons from A1 to C2 with quizzes, and conjugation tables for 966 verbs. Readers tap any word in a story to see its meaning and which verb form it is, listen to passages narrated by text-to-speech voices recorded on a local GPU, and save words to a spaced-repetition daily review or their own flashcard sets. Stories also print as writing-practice sheets and answer keys. Readers share answers to practice questions and correct each other in a community built to be safe for all ages, with an age screen, content filters, flagging, and an admin moderation queue. Chispa, the site's puppy mascot, cheers readers on during quizzes, stars in his own story series, and replies to unanswered posts with corrections drafted by a local LLM (Ollama) that an admin reviews before posting. Since the stories, lessons and verbs are AI-generated, every one has a report-a-mistake button that feeds an admin review queue. It also has an admin dashboard, an A/B-tested Stripe support link, and support for adding more languages. It runs on Node.js with its built-in SQLite and no third-party runtime packages, in Docker with nightly backups, and has structured data and llms.txt for search and AI answer engines.",
+    image: "/images/fluency-through-fables.jpg",
+    alt: "Fluency Through Fables home page: A little story. A lot of possibility.",
     technologies: ["nodejs", "sqlite", "ollama", "stripe", "docker"],
   },
   {
