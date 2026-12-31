@@ -19,9 +19,11 @@ const projects = [
   {
     id: 4,
     title: "BoltSnapBolt - Magic: The Gathering Hub",
-    status: "In Development",
     description:
-      "A Magic: The Gathering site combining card search, a blog, deck building, and daily price history. Celery background jobs import card data and prices from Scryfall, and the deck builder enforces each format's rules, from deck size and copy limits to Commander color identity. A local LLM (Ollama) suggests how cards interact, code checks its claims against each card's exact stats, and players confirm or reject the results. The front end is server-rendered Next.js for SEO, with a Django and Wagtail CMS and API behind it. A CI/CD pipeline tests, builds, and deploys the Docker images.",
+      "A Magic: The Gathering site where players look up any card to see what answers it, what it beats, which cards it's played with in tournaments, and its daily price history. Celery jobs import card data from Scryfall and decklists from TopDeck.gg and Magic Online, label each deck's archetype, and build a network of cards that are played together. A local LLM (Ollama) suggests how cards interact, code checks its claims against each card's exact stats, and players confirm or reject the results. It also has a deck builder that enforces each format's rules, card collections with value tracking and a card scanner, per-format ratings with threaded comments, and a studio that turns blog articles into YouTube Shorts with Gemini. The front end is server-rendered Next.js for SEO, with a Django and Wagtail CMS and API behind it, deployed as Docker images to a DigitalOcean droplet by a CI/CD pipeline.",
+    website: "https://www.boltsnapbolt.com",
+    image: "/images/boltsnapbolt.jpg",
+    alt: "BoltSnapBolt Magic: The Gathering card search home page",
     technologies: [
       "python",
       "django",
@@ -34,7 +36,9 @@ const projects = [
       "celery",
       "redis",
       "ollama",
+      "gemini",
       "docker",
+      "digitalocean",
     ],
   },
   {

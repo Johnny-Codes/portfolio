@@ -8,6 +8,7 @@ const navLinks = {
   home: [
     { label: 'About Me', href: '#about-me' },
     { label: 'Projects', href: '#projects' },
+    { label: 'Research', href: '#research' },
     { label: 'Website Plans', href: '/websites/', highlight: true },
     { label: 'Contact', href: '#contact-me' },
   ],

@@ -4,6 +4,7 @@ import NavBar from "./components/nav/NavBar";
 import ContactForm from "./components/contact/ContactForm";
 import ProjectComponent from "./components/projects/ProjectComponent";
 import AboutMe from "./components/about/AboutMe";
+import Research from "./components/research/Research";
 import Footer from "./components/footer/Footer";
 import WebsitesPage from "./components/websites/WebsitesPage";
 
@@ -31,6 +32,8 @@ const HomePage = () => (
         channel
       </p>
     </project-container>
+
+    <Research />
 
     <ContactForm />
   </content-container>

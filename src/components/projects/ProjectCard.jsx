@@ -41,6 +41,7 @@ const techs = {
   nodejs: <SiNodedotjs />,
   sqlite: <SiSqlite />,
   ollama: "Ollama",
+  gemini: "Gemini",
 };
 
 const ProjectCard = (project) => {
