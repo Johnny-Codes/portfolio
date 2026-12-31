@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Paul Johns PJ Monogram">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f1f1f" />
+      <stop offset="55%" stop-color="#101010" />
+      <stop offset="100%" stop-color="#050505" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a" />
+      <stop offset="45%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+  <!-- Obsidian badge -->
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#bg)" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="14" />
+  <!-- Subtle geometric corner accents -->
+  <path d="M 392 52 H 436 A 24 24 0 0 1 460 76 V 120" fill="none" stroke="#fbbf24" stroke-opacity="0.4" stroke-width="10" stroke-linecap="round" />
+  <path d="M 120 460 H 76 A 24 24 0 0 1 52 436 V 392" fill="none" stroke="#fbbf24" stroke-opacity="0.4" stroke-width="10" stroke-linecap="round" />
+  <!-- Bold geometric P -->
+  <path fill="#ffffff" fill-rule="evenodd" d="M 98 128 H 200 C 248 128 274 156 274 202 C 274 248 248 276 200 276 H 152 V 384 H 98 Z M 152 176 V 228 H 192 C 212 228 222 218 222 202 C 222 186 212 176 192 176 Z" />
+  <!-- Bold geometric J -->
+  <path fill="url(#gold)" d="M 360 128 H 414 V 302 C 414 358 378 390 320 390 C 290 390 266 380 250 366 L 274 322 C 286 332 300 338 318 338 C 344 338 360 324 360 296 Z" />
+</svg>

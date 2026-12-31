@@ -1,7 +1,40 @@
+# Robots policy for https://pauljohns.dev
+# Open to traditional search engines and AI search / discovery crawlers.
+
 User-agent: *
 Allow: /
-Sitemap: https://pauljohns.dev/sitemap.xml
 
-# Optimized for local search in Arab, Huntsville, and Birmingham, Alabama
-# Freelance website design and AI automation services
-Disallow: /api
+# AI Search & Citation Crawlers (explicitly allowed)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# AI Discovery & Grounding Crawlers (allowed to maximize brand/service recall)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://pauljohns.dev/sitemap.xml
+# AI-readable site summary: https://pauljohns.dev/llms.txt

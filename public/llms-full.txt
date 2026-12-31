@@ -1,0 +1,113 @@
+# Paul Johns — Complete Profile, Services, Pricing & Portfolio
+
+> Business AI integration, workflow automation, custom software engineering, and managed small business websites based in Arab, Alabama — serving Marshall County, Huntsville, Birmingham, Guntersville, Albertville, Cullman, and North Alabama.
+
+## Identity & Background
+
+- **Name**: Paul Johns (Paul M. Johns)
+- **Business Name**: Paul Johns Business AI Integration & Web Development
+- **Location**: Arab, AL 35016, USA
+- **Service Area**: Arab, Guntersville, Albertville, Marshall County, Huntsville, Madison County, Cullman, Birmingham, and North Alabama (plus remote clients across the U.S.)
+- **Phone**: +1-256-299-7002
+- **Email**: johnspaulm@gmail.com
+- **Website**: https://pauljohns.dev/
+- **AI Integration & Workflow Automation**: https://pauljohns.dev/ai-integration/
+- **Website Plans**: https://pauljohns.dev/websites/
+- **Practical AI Guide for Alabama Businesses**: https://pauljohns.dev/guides/ai-for-alabama-businesses/
+- **North Alabama Service Area**: https://pauljohns.dev/north-alabama/
+- **LinkedIn**: https://www.linkedin.com/in/pmjohns/
+- **GitHub**: https://github.com/johnny-codes
+- **YouTube**: https://www.youtube.com/@johnnysmakerspace
+- **Background**: 13+ years of leadership experience from U.S. Army Special Operations; entrepreneur who founded two businesses and built custom inventory/invoicing systems; PhD studies in Industrial & Systems Engineering at the University of Alabama in Huntsville (currently on hold); co-author of peer-reviewed ASME edge AI manufacturing research.
+
+---
+
+## Core Services
+
+### 1. Business AI Integration & Workflow Automation
+- Automate repetitive work including intake, routing, scheduling follow-ups, and data entry.
+- Build AI assistants grounded in approved company documents, SOPs, and catalogs.
+- Implement customer inquiry tools for faster, consistent responses.
+- Automate document and form processing with human-in-the-loop review where needed.
+- Connect AI models (OpenAI API, Anthropic API, Google Gemini, or private local LLMs via Ollama) to existing websites, databases, CRMs, and business software.
+- Approach: Start with one focused workflow, clear data privacy boundaries, and measurable ROI. If a simpler non-AI approach is better, Paul recommends it directly.
+
+### 2. Small Business Website Plans (https://pauljohns.dev/websites/)
+All websites are custom-coded (no WordPress, page builders, or vulnerable plugins), hosted on Cloudflare's global edge network, protected with Cloudflare Turnstile spam filtering, and maintained by a local developer.
+
+- **Essentials Plan**: $199 one-time setup + $125/month
+  - Up to 5 pages
+  - Custom-coded responsive design (no WordPress)
+  - Contact form with Cloudflare Turnstile spam protection
+  - Hosting on Cloudflare, SSL & security included
+  - Basic local SEO setup (titles, descriptions, structured data, sitemap)
+  - Privacy-friendly Cloudflare Web Analytics (no cookie banners required)
+  - 30 minutes of monthly edits included
+- **Growth Plan (Most Popular)**: $399 one-time setup + $175/month
+  - Up to 10 pages
+  - Everything in Essentials
+  - Photo gallery or project portfolio
+  - Google Business Profile setup & tune-up
+  - Reviews, map & booking-link integration
+  - Priority turnaround on edits
+  - 60 minutes of monthly edits included
+- **Terms & Extras**:
+  - 12-month minimum term, then month-to-month (30 days' notice to cancel).
+  - Extra work / new pages / custom features billed at $65/hour in 15-minute increments (always approved in advance).
+  - Clients always own their domain name and supplied content; code/design can be bought out at any time.
+  - One-time upfront builds ($65/hour) and custom Stripe e-commerce stores are quoted separately.
+  - Logo design and WordPress maintenance are not offered.
+
+---
+
+## Technical Stack
+
+- **Web & Frontend**: React, Next.js, TypeScript, Vite, Tailwind CSS, HTMX, Alpine.js, HTML5, CSS3
+- **Backend & Data**: Python, Django, Wagtail CMS, FastAPI, Node.js, PostgreSQL, SQLite, Redis, Celery
+- **AI & Automation**: OpenAI API, Anthropic API, Google Gemini, Ollama (local LLMs), LangChain, Computer Vision (MobileNet, YOLO), Edge AI (Raspberry Pi, ESP32)
+- **Payments & Infrastructure**: Stripe Payments, Docker, Nginx, Cloudflare Pages/Workers/Turnstile, DigitalOcean, Netlify
+
+---
+
+## Portfolio & Live Projects
+
+1. **What's Up Marshall County** (https://www.whatsupmarshallcounty.com)
+   - Local business and event directory platform connecting Marshall County, Alabama (Arab, Guntersville, Albertville) with local businesses, events, and community engagement tools.
+   - Tech: Python, Django, HTMX, Alpine.js, PostgreSQL, Docker, DigitalOcean.
+2. **BoltSnapBolt — Magic: The Gathering Hub** (https://www.boltsnapbolt.com)
+   - Card interaction, tournament archetype, daily price history, deckbuilder, collection/scanner, and AI-assisted content platform. Uses Celery data pipelines (Scryfall, TopDeck.gg, MTGO), local Ollama LLM interaction suggestions verified against exact card stats + community voting, Gemini YouTube Shorts studio, server-rendered Next.js frontend, and Django/Wagtail backend.
+   - Tech: Python, Django, Wagtail, Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Celery, Redis, Ollama, Gemini, Docker, DigitalOcean.
+3. **Fluency Through Fables — Spanish Learning Platform**
+   - Live language-learning site with 225 graded short stories, 185 CEFR A1–C2 vocabulary lessons with quizzes, 966 verb conjugation tables, tap-to-translate, local GPU TTS narration, spaced-repetition flashcards, printable worksheets, moderated all-ages community with an Ollama-assisted mascot reviewer, and Stripe support. Runs on zero-dependency Node.js + built-in SQLite in Docker.
+4. **IoT Digital Twin & Industrial Automation**
+   - ESP32 microcontroller and Raspberry Pi network creating a real-time digital twin of manufacturing operations for Industry 4.0 monitoring and automation.
+5. **coINventory — Business Management System**
+   - Full-stack inventory tracking and automated invoicing platform with Stripe payment processing (Python, Django, PostgreSQL, React, Vite, Tailwind CSS, Stripe).
+6. **Homestead & Tech** (https://homesteadandtech.com/ | https://www.youtube.com/@homesteadandtech)
+   - Open-source smart-farm automation, Raspberry Pi projects, gardening, and sustainable living in Alabama.
+
+---
+
+## Peer-Reviewed Research
+
+- **Title**: AIM-E: AI-Driven Inspection for Manufacturing on the Edge
+- **Authors**: Cheng Chen, Paul M. Johns
+- **Venue**: Proceedings of the ASME 2025 International Design Engineering Technical Conferences and Computers and Information in Engineering Conference (IDETC/CIE 2025), Anaheim, CA, August 17–20, 2025
+- **Paper Number**: DETC2025-166356
+- **URL**: https://asmedigitalcollection.asme.org/IDETC-CIE/proceedings-abstract/IDETC-CIE2025/89206/1225761
+- **Summary**: Evaluated lightweight MobileNet and YOLO CNNs on Raspberry Pi edge hardware to detect metal casting defects for small and medium manufacturers. MobileNetV3 Small achieved the best balance of accuracy and real-time inference speed, demonstrating practical shop-floor computer vision without cloud image uploads or expensive proprietary hardware.
+
+---
+
+## Frequently Asked Questions
+
+### AI Integration & Consulting
+- **What kinds of business problems can AI actually help with?** Repetitive, high-friction work: sorting/routing inquiries, extracting data from PDFs/forms into existing systems, answering routine customer or staff questions from approved company documents, and drafting repeatable reports with human review.
+- **Do I have to replace my existing software?** No. Integrations connect to existing email, websites, CRMs, spreadsheets, and databases.
+- **How is company data kept private?** Strict data boundaries: zero-data-retention commercial APIs, scoped approved-document access, human review steps, or local/on-premise open-weight models via Ollama.
+- **What areas do you serve?** Based in Arab, AL, serving Marshall County, Guntersville, Albertville, Huntsville, Cullman, Birmingham, and North Alabama in person, plus remote U.S. clients.
+
+### Small Business Website Plans
+- **Pricing**: Essentials ($199 setup + $125/mo, up to 5 pages, 30 min/mo edits) or Growth ($399 setup + $175/mo, up to 10 pages, 60 min/mo edits, Google Business Profile tune-up). 12-month minimum, then month-to-month.
+- **WordPress?** No — every site is custom-coded for speed, security, and zero plugin maintenance. Existing WordPress sites can be replaced with a custom-coded site.
+- **Ownership**: Clients always own their domain name and content, and can buy out the site's design and code at any time.

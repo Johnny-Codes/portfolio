@@ -1,0 +1,33 @@
+# Paul Johns — Business AI Integration & Web Development
+
+> Paul Johns is a web developer, software engineer, and AI integration specialist based in Arab, Alabama (serving Marshall County, Guntersville, Albertville, Huntsville, Cullman, Birmingham, and North Alabama). He builds practical AI workflow automations, private local/cloud LLM integrations, custom software, and managed custom-coded websites for small and medium-sized businesses.
+
+## Core Pages
+
+- [Home — Business AI Integration, Automation & Portfolio](https://pauljohns.dev/): Overview of services, portfolio projects, ASME 2025 peer-reviewed edge AI research, FAQs, and consultation contact.
+- [Business AI Integration & Workflow Automation](https://pauljohns.dev/ai-integration/): 5 concrete workflows automated (lead intake/routing, private SOP/document assistants, PDF/invoice extraction, inquiry drafting, shop-floor edge AI), Cloud API vs. Private Local LLM (Ollama) comparison, pilot process, transparent pricing ($65/hr or fixed pilot), FAQs, and workflow audit intake.
+- [Small Business Website Plans & Pricing](https://pauljohns.dev/websites/): Managed, custom-coded websites (no WordPress) hosted on Cloudflare with monthly edits included. Setup from $199, then from $125/month.
+- [Practical Field Guide: How Alabama Small Businesses Actually Use AI](https://pauljohns.dev/guides/ai-for-alabama-businesses/): Engineer's guide covering the 3-question ROI test, industry use-case table (trades, manufacturing, offices, retail), 3-tier data privacy playbook, and 5 signs NOT to use AI.
+- [North Alabama Service Area](https://pauljohns.dev/north-alabama/): Local web development and AI consulting coverage across Marshall County (Arab, Guntersville, Albertville), Huntsville & Madison County, Cullman, and Greater Birmingham.
+- [Full Machine-Readable Profile](https://pauljohns.dev/llms-full.txt): Complete services, pricing, project summaries, research details, guide takeaways, and FAQs in a single Markdown document.
+
+## Services
+
+- **Business AI Integration & Workflow Automation**: Intake and routing automation, AI assistants grounded in approved company documents, customer inquiry tools, document/form processing with human review, shop-floor edge computer vision, and private local LLM deployment (Ollama) or zero-retention OpenAI/Anthropic APIs. Free 30-minute audit; pilots billed by fixed milestone or $65/hour.
+- **Small Business Websites (Monthly Plans)**: Essentials ($199 setup + $125/mo, up to 5 pages, 30 min/mo edits) and Growth ($399 setup + $175/mo, up to 10 pages, 60 min/mo edits, Google Business Profile setup). 12-month minimum, then month-to-month. Custom-coded, hosted on Cloudflare with Turnstile spam protection and local SEO basics.
+- **Custom Web Applications & E-Commerce**: React, Next.js, TypeScript, Python, Django, Node.js, PostgreSQL, SQLite, Docker, and Stripe payments.
+
+## Featured Work & Research
+
+- [What's Up Marshall County](https://www.whatsupmarshallcounty.com): Local business and event directory serving Arab, Guntersville, Albertville, and Marshall County, AL.
+- [BoltSnapBolt](https://www.boltsnapbolt.com): Next.js + Django + Wagtail + Ollama Magic: The Gathering card interaction, tournament archetype, and deckbuilding platform.
+- [AIM-E: AI-Driven Inspection for Manufacturing on the Edge (ASME IDETC/CIE 2025)](https://asmedigitalcollection.asme.org/IDETC-CIE/proceedings-abstract/IDETC-CIE2025/89206/1225761): Peer-reviewed paper (DETC2025-166356) co-authored by Cheng Chen and Paul M. Johns on running MobileNet/YOLO defect detection on low-cost Raspberry Pi edge hardware.
+
+## Contact & Official Profiles
+
+- **Location**: Arab, AL 35016 (in-person meetings across Marshall County, Huntsville, Cullman, and Birmingham; remote across the U.S.)
+- **Phone**: +1-256-299-7002
+- **Email**: johnspaulm@gmail.com
+- **LinkedIn**: https://www.linkedin.com/in/pmjohns/
+- **GitHub**: https://github.com/johnny-codes
+- **YouTube**: https://www.youtube.com/@johnnysmakerspace

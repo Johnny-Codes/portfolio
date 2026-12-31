@@ -12,6 +12,11 @@ export default defineConfig({
       input: {
         main: fileURLToPath(new URL('./index.html', import.meta.url)),
         websites: fileURLToPath(new URL('./websites/index.html', import.meta.url)),
+        aiIntegration: fileURLToPath(new URL('./ai-integration/index.html', import.meta.url)),
+        aiGuide: fileURLToPath(
+          new URL('./guides/ai-for-alabama-businesses/index.html', import.meta.url),
+        ),
+        northAlabama: fileURLToPath(new URL('./north-alabama/index.html', import.meta.url)),
       },
     },
   },

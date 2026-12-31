@@ -173,3 +173,76 @@ export const websiteIntakeForm = {
 
 // Hidden honeypot input name. Real users never see or fill it.
 export const HONEYPOT_FIELD = "company_website";
+
+export const aiIntakeForm = {
+  id: "ai-intake",
+  title: "AI workflow consultation intake",
+  sections: [
+    {
+      title: "About you",
+      fields: [
+        { name: "name", label: "Your name", type: "text", required: true, maxLength: 120 },
+        { name: "email", label: "Email", type: "email", required: true, maxLength: 200 },
+        { name: "phone", label: "Phone", type: "tel", maxLength: 40 },
+        { name: "businessName", label: "Company name", type: "text", required: true, maxLength: 160 },
+        {
+          name: "location",
+          label: "Where are you located?",
+          type: "text",
+          maxLength: 160,
+          placeholder: "e.g. Huntsville, Arab, Birmingham",
+        },
+        {
+          name: "teamSize",
+          label: "Approximate team size",
+          type: "select",
+          options: ["Just me", "2–10 people", "11–50 people", "51–200 people", "200+"],
+        },
+      ],
+    },
+    {
+      title: "Workflow & privacy needs",
+      fields: [
+        {
+          name: "workflowType",
+          label: "Which workflows are you most interested in?",
+          type: "checkboxes",
+          options: [
+            "Lead intake, triage & routing",
+            "Private company document / SOP assistant",
+            "PDF, invoice, or form data extraction",
+            "Customer inquiry drafting & FAQ responses",
+            "Connecting AI to existing CRM / database",
+            "Edge AI / shop-floor computer vision",
+          ],
+        },
+        {
+          name: "privacyRequirement",
+          label: "Data sensitivity / deployment preference",
+          type: "radio",
+          required: true,
+          options: [
+            "Commercial API (zero-data-retention cloud)",
+            "Private local / on-premise LLM (Ollama)",
+            "Not sure yet — help me decide",
+          ],
+        },
+        {
+          name: "currentTools",
+          label: "What tools or software does this workflow touch today?",
+          type: "text",
+          maxLength: 300,
+          placeholder: "e.g. Gmail/Outlook, QuickBooks, HubSpot, Excel, custom database",
+        },
+        {
+          name: "bottleneck",
+          label: "Describe the repetitive task or bottleneck you want to solve",
+          type: "textarea",
+          required: true,
+          maxLength: 3000,
+          placeholder: "What happens step-by-step today, how often does it happen, and roughly how many hours a week does it take?",
+        },
+      ],
+    },
+  ],
+};

@@ -1,5 +1,5 @@
-import "./App.css";
 import PropTypes from "prop-types";
+import { FaYoutube } from "react-icons/fa";
 import NavBar from "./components/nav/NavBar";
 import ContactForm from "./components/contact/ContactForm";
 import ProjectComponent from "./components/projects/ProjectComponent";
@@ -7,85 +7,83 @@ import AboutMe from "./components/about/AboutMe";
 import Research from "./components/research/Research";
 import Footer from "./components/footer/Footer";
 import WebsitesPage from "./components/websites/WebsitesPage";
+import AiIntegrationPage from "./components/ai/AiIntegrationPage";
+import AiGuidePage from "./components/guides/AiGuidePage";
+import NorthAlabamaPage from "./components/local/NorthAlabamaPage";
+import { PAGE_IDS } from "./pages";
 
 const HomePage = () => (
-  <content-container>
+  <>
     <AboutMe />
-    <project-container>
-      <h2 id="projects" className="text-3xl text-center underline decoration-professional-yellow mt-4">
-        Portfolio & Client Work
-      </h2>
-      <p className="text-center text-professional-silver mt-2 mb-4 text-lg">
-        Business AI Integration, Workflow Automation & Web Development
-      </p>
+
+    <section aria-labelledby="projects" className="py-10">
+      <div className="text-center mb-8">
+        <h2
+          id="projects"
+          className="scroll-mt-24 text-3xl sm:text-4xl font-bold text-white border-b-4 border-professional-yellow inline-block pb-2"
+        >
+          Portfolio &amp; Client Work
+        </h2>
+        <p className="text-professional-silver mt-3 text-lg">
+          Business AI Integration, Workflow Automation &amp; Custom Web Development
+        </p>
+      </div>
+
       <ProjectComponent />
-      <p className="m-4 text-lg">
-        Visit my{" "}
+
+      <div className="mt-8 text-center">
         <a
           href="https://www.youtube.com/@johnnysmakerspace"
           target="_blank"
-          rel="noreferrer"
-          className="hover:cursor-pointer hover:underline hover:text-professional-silver"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-professional-darkgrey border border-professional-midgrey text-professional-offwhite hover:border-professional-yellow hover:text-professional-yellow transition-colors text-base font-medium"
         >
-          YouTube
-        </a>{" "}
-        channel
-      </p>
-    </project-container>
+          <FaYoutube className="text-professional-yellow text-xl" aria-hidden="true" />
+          Watch builds &amp; tutorials on YouTube
+        </a>
+      </div>
+    </section>
 
     <Research />
 
     <ContactForm />
-  </content-container>
+  </>
 );
 
 const pages = {
   home: HomePage,
   websites: WebsitesPage,
+  "ai-integration": AiIntegrationPage,
+  "ai-guide": AiGuidePage,
+  "north-alabama": NorthAlabamaPage,
 };
 
 function App({ page = "home" }) {
   const Page = pages[page] ?? HomePage;
 
   return (
-    <div className="bg-black text-professional-offwhite relative overflow-hidden">
-      {/* Geometric Background Shapes */}
-      <div className="fixed inset-0 pointer-events-none overflow-hidden z-0">
-        {/* Large Circle - Top Right */}
-        <div className="absolute -top-32 -right-32 w-96 h-96 rounded-full border-4 border-professional-yellow opacity-10"></div>
-
-        {/* Medium Circle - Bottom Left */}
-        <div className="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-professional-darkyellow opacity-5"></div>
-
-        {/* Triangle Shape - Top Left */}
-        <div className="absolute top-1/4 left-10 w-0 h-0 border-l-[100px] border-l-transparent border-r-[100px] border-r-transparent border-b-[173px] border-b-professional-yellow opacity-5 rotate-12"></div>
-
-        {/* Small Circle - Middle Right */}
-        <div className="absolute top-1/2 right-20 w-32 h-32 rounded-full border-2 border-professional-yellow opacity-15"></div>
-
-        {/* Rectangle - Bottom Right */}
-        <div className="absolute bottom-1/4 right-1/3 w-48 h-24 bg-professional-yellow opacity-5 rotate-45"></div>
-
-        {/* Diagonal Lines */}
-        <div className="absolute top-1/3 left-1/4 w-1 h-64 bg-professional-yellow opacity-10 rotate-45"></div>
-        <div className="absolute bottom-1/3 right-1/4 w-1 h-48 bg-professional-yellow opacity-10 -rotate-45"></div>
-
-        {/* Small Circles Pattern - Center */}
-        <div className="absolute top-2/3 left-1/2 w-12 h-12 rounded-full border-2 border-professional-yellow opacity-20"></div>
-        <div className="absolute top-2/3 left-1/2 translate-x-16 w-8 h-8 rounded-full bg-professional-yellow opacity-10"></div>
+    <div className="min-h-screen bg-professional-black text-professional-offwhite relative overflow-x-clip">
+      {/* Subtle Geometric & Ambient Background */}
+      <div className="fixed inset-0 pointer-events-none overflow-hidden z-0" aria-hidden="true">
+        <div className="absolute inset-0 bg-subtle-grid opacity-60" />
+        <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[780px] h-[420px] rounded-full bg-professional-yellow/10 blur-3xl" />
+        <div className="absolute -top-32 -right-32 w-96 h-96 rounded-full border-4 border-professional-yellow opacity-10" />
+        <div className="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-professional-darkyellow opacity-5" />
+        <div className="absolute top-1/2 right-16 w-32 h-32 rounded-full border-2 border-professional-yellow opacity-10" />
+        <div className="absolute bottom-1/4 left-12 w-24 h-24 rounded-full border border-professional-yellow opacity-10" />
       </div>
 
-      <div className="relative z-10">
+      <div className="relative z-10 flex flex-col min-h-screen">
         <NavBar page={page} />
-        <div className="max-w-screen-lg mx-auto p-4">
+        <main className="flex-1 max-w-screen-lg w-full mx-auto px-4 sm:px-6 py-4">
           <Page />
-        </div>
-        <Footer />
+        </main>
+        <Footer page={page} />
       </div>
     </div>
   );
 }
 
-App.propTypes = { page: PropTypes.oneOf(["home", "websites"]) };
+App.propTypes = { page: PropTypes.oneOf(PAGE_IDS) };
 
 export default App;

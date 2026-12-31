@@ -1,5 +1,6 @@
 import SchemaForm from "../forms/SchemaForm";
 import { websiteIntakeForm } from "../../forms/schemas";
+import { websitesFaqs as faqs } from "../../data/faqs";
 import {
   HOURLY_RATE,
   MINIMUM_TERM_MONTHS,
@@ -34,49 +35,6 @@ const steps = [
   },
 ];
 
-const faqs = [
-  {
-    q: "Why a monthly plan instead of one big up-front price?",
-    a: "You get a professional site without a large up-front bill, and it never goes stale. Hosting, security, updates, and your monthly edits are all covered by one predictable payment, with one local person to call.",
-  },
-  {
-    q: "What counts as an edit?",
-    a: `Updating text, swapping photos, changing hours or prices, adding a team member, posting a special, and similar small changes. New pages, redesigns, and new features are quoted separately at ${formatUSD(HOURLY_RATE)}/hour. Unused edit time doesn't roll over.`,
-  },
-  {
-    q: "What if I need more than my monthly edit time?",
-    a: `Extra time is billed at ${formatUSD(HOURLY_RATE)}/hour in 15-minute increments. I'll always tell you before starting anything that goes over your plan.`,
-  },
-  {
-    q: `What happens after the ${MINIMUM_TERM_MONTHS}-month minimum?`,
-    a: "Your plan continues month to month. You can cancel any time with 30 days' notice.",
-  },
-  {
-    q: "Do I own my website?",
-    a: "You always own your domain name and the content you provide: your text, photos, and logo. If you ever want to host it somewhere else, you can buy out the site's design and code at any time.",
-  },
-  {
-    q: "Can I pay for the website up front instead?",
-    a: `Yes. I can quote a one-time build at my ${formatUSD(HOURLY_RATE)}/hour rate, paired with a smaller monthly hosting plan. Just mention it in the form or during our consultation.`,
-  },
-  {
-    q: "I already have a website. Can you replace it?",
-    a: "Absolutely. I'll rebuild it on the same plans, move your domain over, and make sure your existing Google listing keeps pointing to the right place.",
-  },
-  {
-    q: "Do you build or maintain WordPress sites?",
-    a: "No. Every site I build is custom-coded, with no WordPress, page builders, or plugins. That means faster load times, far fewer security holes, and no plugin updates that break things. If you have a WordPress site today, I can replace it with a custom site, but I don't take over or maintain WordPress sites.",
-  },
-  {
-    q: "Do you design logos?",
-    a: "No, logo design isn't something I offer. If you already have a logo, I'll build the site around it. If you don't, I'll use a clean text version of your business name, and you can add a logo whenever you have one.",
-  },
-  {
-    q: "Do you build online stores?",
-    a: "Yes, but e-commerce is quoted separately because it depends on how many products you sell and how you handle shipping and payments. Tell me about it in the form.",
-  },
-];
-
 const WebsitesPage = () => (
   <>
     {/* Hero */}
@@ -108,7 +66,7 @@ const WebsitesPage = () => (
     </section>
 
     {/* How it works */}
-    <section id="how-it-works" className="py-10 scroll-mt-4">
+    <section id="how-it-works" className="py-10 scroll-mt-24">
       <h2 className="text-3xl text-center font-bold border-b-4 border-professional-yellow pb-4 mb-8">How It Works</h2>
       <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
         {steps.map((step, i) => (
@@ -124,7 +82,7 @@ const WebsitesPage = () => (
     </section>
 
     {/* Plans */}
-    <section id="plans" className="py-10 scroll-mt-4">
+    <section id="plans" className="py-10 scroll-mt-24">
       <h2 className="text-3xl text-center font-bold border-b-4 border-professional-yellow pb-4 mb-3">Plans &amp; Pricing</h2>
       <p className="text-center text-lg text-professional-silver mb-8">
         Low setup fee, one monthly price, {MINIMUM_TERM_MONTHS}-month minimum. No surprise bills.
@@ -195,7 +153,7 @@ const WebsitesPage = () => (
     </section>
 
     {/* FAQ */}
-    <section id="faq" className="py-10 scroll-mt-4">
+    <section id="faq" className="py-10 scroll-mt-24">
       <h2 className="text-3xl text-center font-bold border-b-4 border-professional-yellow pb-4 mb-8">
         Frequently Asked Questions
       </h2>
@@ -216,7 +174,7 @@ const WebsitesPage = () => (
     </section>
 
     {/* Intake form */}
-    <section id="intake" className="py-10 scroll-mt-4">
+    <section id="intake" className="py-10 scroll-mt-24">
       <h2 className="text-3xl text-center font-bold border-b-4 border-professional-yellow pb-4 mb-3">
         Start Your Website
       </h2>
